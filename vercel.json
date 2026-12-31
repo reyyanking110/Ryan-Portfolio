@@ -4,6 +4,14 @@
     {
       "source": "/reyyan_abbas_creative_developer_brand_designer.html",
       "destination": "/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms-and-conditions.html"
     }
   ]
 }

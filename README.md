@@ -115,10 +115,12 @@ Then open `http://localhost:8000` in your browser. (An internet connection is ne
 ```
 Ryan-Portfolio/
 ├── index.html          ← the entire portfolio (markup, styles & scripts)
+├── privacy-policy.html ← Privacy Policy page
+├── terms-and-conditions.html ← Terms & Conditions page
 ├── assets/
 │   ├── hero.svg        ← animated hero artwork used in this README
 │   └── divider.svg     ← animated divider used in this README
-├── vercel.json         ← rewrites the old long page URL to /
+├── vercel.json         ← rewrites (old long URL → /, /privacy, /terms)
 └── README.md           ← you are here
 ```
 
@@ -131,6 +133,13 @@ Ryan-Portfolio/
 Independent graphic designer and web developer based in **Karachi, Pakistan**. Through **REYYAN GRAPHIX DESIGNZ** he works on brand identities, logos, social media graphics, YouTube thumbnails, and modern web applications — and manages the online presence of local business clients. Currently completing a **Certificate in Information Technology (CIT), 2025–2026**.
 
 ---
+
+## Legal
+
+- [Privacy Policy](https://ryanbhai.vercel.app/privacy-policy.html) — what this site collects (email enquiries only; no accounts, no payments) and how it is used
+- [Terms & Conditions](https://ryanbhai.vercel.app/terms-and-conditions.html) — acceptable use, intellectual property, third-party links and liability
+
+Both pages are linked in the portfolio footer and in the Connect section.
 
 ## Let's Connect
 
