@@ -1,1 +1,153 @@
-# Ryan-Portfolio
+<a id="top"></a>
+
+<p align="center">
+  <img src="assets/hero.svg" alt="Reyyan Abbas — Creative Developer and Brand Designer" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://ryanbhai.vercel.app/"><img src="https://img.shields.io/badge/Live_Portfolio-ryanbhai.vercel.app-F5C112?style=for-the-badge&logo=vercel&logoColor=black" alt="Live Portfolio"></a>
+  <a href="https://github.com/reyyanking110"><img src="https://img.shields.io/badge/GitHub-reyyanking110-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.youtube.com/@ItsRyanGraphix"><img src="https://img.shields.io/badge/YouTube-ItsRyanGraphix-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
+
+<p align="center">
+  <em>Ideas · Design · Impact</em> — the official portfolio of <strong>Reyyan Abbas</strong>,<br>
+  founder of <strong>REYYAN GRAPHIX DESIGNZ</strong>, crafting brand identities and interactive web experiences from Karachi, Pakistan.
+</p>
+
+---
+
+### New here? Start in 30 seconds
+
+> **1.** Visit the live portfolio — **[ryanbhai.vercel.app](https://ryanbhai.vercel.app/)**
+> **2.** Move your cursor over the hero — the **ShapeWaves** canvas ripples in 3D
+> **3.** Explore featured projects, then tap **Connect** to start a conversation
+
+---
+
+## Live Projects
+
+| Project | What it is | |
+| --- | --- | --- |
+| **Ryan Graphix** | Brand & design studio presence on the web | [Visit ↗](https://ryangraphix.vercel.app/) |
+| **Ryan Game** | Interactive browser game build | [Visit ↗](https://ryangame.vercel.app/) |
+| **PMP4Flow** | Focused web app, live on Vercel | [Visit ↗](https://pmp4flow.vercel.app/) |
+| **Blink Catcher** | Fast-paced interactive mini-experience | [Visit ↗](https://blink-catcher.vercel.app/) |
+| **Shia Pearl** | Elegant event / community website | [Visit ↗](https://shiapearl.vercel.app/) |
+| **YouTube — @ItsRyanGraphix** | Creative shorts, visual identities & AI design showcases | [Watch ↗](https://www.youtube.com/@ItsRyanGraphix) |
+
+Every project above is featured, with its story, on the [portfolio](https://ryanbhai.vercel.app/#projects).
+
+---
+
+## Inside the Experience
+
+- **Interactive hero** — a WebGL-style *ShapeWaves* particle field that reacts to movement and clicks
+- **Editorial layout** — dark obsidian surfaces, brushed-silver text, and a signature gold accent
+- **Scroll choreography** — GSAP-powered reveals, magnetic buttons, and animated counters
+- **Full story arc** — selected work → profile → creative journey → skills → connect, in one smooth page
+
+Explore it section by section: [Projects](https://ryanbhai.vercel.app/#projects/) · [About](https://ryanbhai.vercel.app/#about/) · [Journey](https://ryanbhai.vercel.app/#journey/) · [Skills](https://ryanbhai.vercel.app/#skills/) · [Connect](https://ryanbhai.vercel.app/#connect/)
+
+---
+
+## Tech Stack
+
+**Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/_tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+
+**Design & Direction**
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+
+**Platform**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+<details>
+<summary><strong>Design system</strong> — the look behind the site</summary>
+
+<br>
+
+| Token | Value | |
+| --- | --- | --- |
+| Obsidian Void | `#070709` | ● Background |
+| Surface | `#0D0D11` | ● Cards & panels |
+| Brand Gold | `#F5C112` | ● Accent & highlights |
+| Silver Ink | `#B9B9C3` | ● Body text |
+| Display | Space Grotesk | Headings |
+| Body | Inter | Text |
+| Mono | JetBrains Mono | Labels & data |
+
+</details>
+
+---
+
+## Run It Locally
+
+No build step — the whole site is a single static page.
+
+```bash
+git clone https://github.com/reyyanking110/Ryan-Portfolio.git
+cd Ryan-Portfolio
+
+# Option A — any static server
+python3 -m http.server 8000
+
+# Option B
+npx serve .
+```
+
+Then open `http://localhost:8000` in your browser. (An internet connection is needed for the Tailwind / GSAP CDNs and web fonts.)
+
+<details>
+<summary><strong>Project structure</strong></summary>
+
+```
+Ryan-Portfolio/
+├── index.html          ← the entire portfolio (markup, styles & scripts)
+├── assets/
+│   ├── hero.svg        ← animated hero artwork used in this README
+│   └── divider.svg     ← animated divider used in this README
+├── vercel.json         ← rewrites the old long page URL to /
+└── README.md           ← you are here
+```
+
+</details>
+
+---
+
+## About Reyyan
+
+Independent graphic designer and web developer based in **Karachi, Pakistan**. Through **REYYAN GRAPHIX DESIGNZ** he works on brand identities, logos, social media graphics, YouTube thumbnails, and modern web applications — and manages the online presence of local business clients. Currently completing a **Certificate in Information Technology (CIT), 2025–2026**.
+
+---
+
+## Let's Connect
+
+<p align="left">
+  <a href="https://ryanbhai.vercel.app/#connect"><img src="https://img.shields.io/badge/Portfolio-ryanbhai.vercel.app-F5C112?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"></a>
+  <a href="mailto:reyyanabbas658@gmail.com"><img src="https://img.shields.io/badge/Email-reyyanabbas658@gmail.com-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/reyyanking110"><img src="https://img.shields.io/badge/GitHub-reyyanking110-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://www.youtube.com/@ItsRyanGraphix"><img src="https://img.shields.io/badge/YouTube-ItsRyanGraphix-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
+
+<p align="center">
+  <strong>Designed &amp; built by Reyyan Abbas</strong> · REYYAN GRAPHIX DESIGNZ · Karachi, Pakistan<br>
+  <sub>Discipline in design. Precision in code.</sub>
+</p>
+
+<p align="center"><a href="#top">↑ Back to top</a></p>
