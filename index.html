@@ -572,6 +572,50 @@
     .back-to-top.show { opacity: 1; pointer-events: auto; transform: translateY(0); }
     .back-to-top:hover { background: rgba(245,193,18,0.14); }
 
+    /* ===== Visible frontend wow layer ===== */
+
+    /* Hero title split-line reveal masks */
+    .split-mask {
+      display: inline-block; overflow: hidden; vertical-align: top;
+      padding-bottom: 0.09em; margin-bottom: -0.09em;
+    }
+    .split-inner { display: inline-block; will-change: transform; }
+
+    /* Journey Scroll Stack — sticky cards that stack, scale and dim on scroll */
+    #journey .timeline-item {
+      position: sticky;
+      background: rgba(13,13,17,0.94);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 26px 26px 26px 34px;
+      margin-bottom: 22px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+      will-change: transform, filter;
+    }
+    #journey .timeline-item:nth-child(1) { top: 108px; }
+    #journey .timeline-item:nth-child(2) { top: 124px; }
+    #journey .timeline-item:nth-child(3) { top: 140px; }
+    @media (max-width: 1023px) {
+      #journey .timeline-item:nth-child(1) { top: 92px; }
+      #journey .timeline-item:nth-child(2) { top: 106px; }
+      #journey .timeline-item:nth-child(3) { top: 120px; }
+    }
+
+    /* 3D tilt + glare cards (emblem / inspector stage) */
+    [data-tilt] {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.35s cubic-bezier(0.22,1,0.36,1);
+      will-change: transform;
+    }
+    [data-tilt]::before {
+      content: ''; position: absolute; inset: 0; border-radius: inherit;
+      pointer-events: none; z-index: 1; opacity: 0; transition: opacity 0.3s ease;
+      background: radial-gradient(300px circle at var(--mx,50%) var(--my,50%), rgba(245,193,18,0.16), transparent 65%);
+    }
+    [data-tilt]:hover::before { opacity: 1; }
+
     @media (prefers-reduced-motion: reduce) {
       .marquee-track, .circular-badge svg { animation: none !important; }
     }
@@ -649,7 +693,7 @@
     <section id="hero" class="section-frame hero-frame flex flex-col justify-between pt-28 pb-12 px-5 sm:px-8 max-w-7xl mx-auto">
       <div class="my-auto max-w-3xl">
         <div class="kicker mb-6 hero-reveal">Ideas &middot; Design &middot; Impact</div>
-        <h1 class="font-display font-bold tracking-[-0.03em] leading-[0.96] text-[clamp(2.85rem,7.2vw,6.2rem)] text-[#f4f4f6] mb-6 hero-reveal">
+        <h1 class="font-display font-bold tracking-[-0.03em] leading-[0.96] text-[clamp(2.85rem,7.2vw,6.2rem)] text-[#f4f4f6] mb-6">
           Reyyan<br />
           <span class="text-[#f5c112]">Abbas</span>
         </h1>
@@ -709,7 +753,7 @@
           </h2>
         </div>
         <div class="lg:col-span-5 reveal-block">
-          <div class="inspector-box p-5 flex items-start justify-between gap-4">
+          <div class="inspector-box p-5 flex items-start justify-between gap-4" data-tilt="5">
             <div>
               <div class="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-[#f5c112] mb-1">Active 3D Artifact</div>
               <div class="font-display font-semibold text-base text-[#f4f4f6]" id="activeArtifactName">YouTube &mdash; @ItsRyanGraphix</div>
@@ -737,7 +781,7 @@
     <section id="about" class="section-frame py-24 sm:py-32 px-5 sm:px-8 max-w-7xl mx-auto">
       <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
         <div class="lg:col-span-5 reveal-block">
-          <div class="border border-white/15 p-3 bg-[#0d0d11]/85 max-w-sm relative">
+          <div id="emblemCard" data-tilt="7" class="border border-white/15 p-3 bg-[#0d0d11]/85 max-w-sm relative">
             <div class="circular-badge" aria-hidden="true">
               <svg viewBox="0 0 120 120">
                 <defs>
@@ -1748,6 +1792,123 @@
         });
       }
 
+      /* =====================================================================
+         6D. VISIBLE WOW LAYER — split hero reveal, journey scroll-stack,
+         decrypted kickers, 3D tilt cards (all vanilla, React Bits-inspired)
+         ===================================================================== */
+      function splitHeroTitle() {
+        if (prefersReducedMotion || typeof gsap === 'undefined') return;
+        const h1 = document.querySelector('#hero h1');
+        if (!h1) return;
+        const units = [];
+        Array.from(h1.childNodes).forEach(node => {
+          if (node.nodeName === 'BR') { units.push(document.createElement('br')); return; }
+          if (node.nodeType === 3) {
+            node.textContent.split(/\s+/).filter(Boolean).forEach(w => {
+              const s = document.createElement('span');
+              s.textContent = w;
+              units.push(s);
+            });
+            return;
+          }
+          if (node.nodeType === 1) {
+            const s = document.createElement('span');
+            s.textContent = node.textContent;
+            s.className = node.className;
+            units.push(s);
+          }
+        });
+        if (!units.some(u => u.nodeType === 1)) return;
+        h1.innerHTML = '';
+        const inners = [];
+        units.forEach(u => {
+          if (u.nodeName === 'BR') { h1.appendChild(document.createElement('br')); return; }
+          const mask = document.createElement('span');
+          mask.className = 'split-mask';
+          const inner = document.createElement('span');
+          inner.className = 'split-inner';
+          inner.appendChild(u);
+          mask.appendChild(inner);
+          h1.appendChild(mask);
+          h1.appendChild(document.createTextNode(' '));
+          inners.push(inner);
+        });
+        gsap.from(inners, { yPercent: 115, duration: 1.05, ease: 'power4.out', stagger: 0.13, delay: 0.15 });
+      }
+
+      function initCardTilt() {
+        if (prefersReducedMotion || !finePointer) return;
+        document.querySelectorAll('[data-tilt]').forEach(el => {
+          const max = parseFloat(el.getAttribute('data-tilt')) || 7;
+          el.addEventListener('pointermove', (e) => {
+            const rect = el.getBoundingClientRect();
+            const px = (e.clientX - rect.left) / rect.width;
+            const py = (e.clientY - rect.top) / rect.height;
+            el.style.setProperty('--mx', (px * 100) + '%');
+            el.style.setProperty('--my', (py * 100) + '%');
+            const tiltX = (0.5 - py) * max * 0.7;
+            const tiltY = (px - 0.5) * max;
+            el.style.transform = 'perspective(900px) rotateX(' + tiltX.toFixed(2) + 'deg) rotateY(' + tiltY.toFixed(2) + 'deg)';
+          });
+          el.addEventListener('pointerleave', () => { el.style.transform = ''; });
+        });
+      }
+
+      function initDecryptedText() {
+        if (prefersReducedMotion || !('IntersectionObserver' in window)) return;
+        const glyphs = '!<>-_\\/[]{}=+*^?#01';
+        const io = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            io.unobserve(entry.target);
+            const el = entry.target;
+            const original = el.textContent;
+            const len = original.length;
+            let frame = 0;
+            const total = 22;
+            const tick = () => {
+              frame++;
+              const resolved = Math.floor((frame / total) * len);
+              let out = original.slice(0, resolved);
+              for (let i = resolved; i < len; i++) {
+                out += original[i] === ' ' ? ' ' : glyphs[Math.floor(Math.random() * glyphs.length)];
+              }
+              el.textContent = out;
+              if (frame < total) requestAnimationFrame(tick);
+              else el.textContent = original;
+            };
+            tick();
+          });
+        }, { threshold: 0.4 });
+        document.querySelectorAll('.kicker').forEach(el => io.observe(el));
+      }
+
+      function initScrollStack() {
+        if (prefersReducedMotion) return;
+        const items = Array.from(document.querySelectorAll('#journey .timeline-item'));
+        if (items.length < 2) return;
+        let ticking = false;
+        const update = () => {
+          ticking = false;
+          const vh = window.innerHeight;
+          items.forEach((item, i) => {
+            if (i === items.length - 1) { item.style.transform = ''; item.style.filter = ''; return; }
+            const stuckTop = parseFloat(getComputedStyle(item).top) || 0;
+            if (item.getBoundingClientRect().top > stuckTop + 2) {
+              item.style.transform = ''; item.style.filter = ''; return;
+            }
+            const nextTop = items[i + 1].getBoundingClientRect().top;
+            const p = Math.min(1, Math.max(0, (vh - nextTop) / (vh * 0.55)));
+            item.style.transform = 'scale(' + (1 - p * 0.07).toFixed(3) + ')';
+            item.style.filter = 'brightness(' + (1 - p * 0.35).toFixed(3) + ')';
+          });
+        };
+        window.addEventListener('scroll', () => {
+          if (!ticking) { ticking = true; requestAnimationFrame(update); }
+        }, { passive: true });
+        update();
+      }
+
       /* Boot */
       initShapeWaves();
       renderProjects();
@@ -1757,6 +1918,10 @@
       initClickSpark();
       initGlowCursor();
       initBackToTop();
+      splitHeroTitle();
+      initCardTilt();
+      initDecryptedText();
+      initScrollStack();
     })();
   </script>
 </body>

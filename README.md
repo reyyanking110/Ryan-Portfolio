@@ -59,7 +59,10 @@ Inspired by [React Bits](https://reactbits.dev/get-started/index) (240 animated 
 | Magnetic buttons | [Magnet](https://reactbits.dev/animations/magnet) | Buttons drift toward the cursor |
 | Scroll reveals | [Scroll Reveal](https://reactbits.dev/text-animations/scroll-reveal) | GSAP scroll-triggered entrances |
 | Spotlight rows | [Spotlight Card](https://reactbits.dev/components/spotlight-card) | Gold light follows your cursor across each project row |
-| Gentle 3D tilt | [Tilted Card](https://reactbits.dev/components/tilted-card) | Rows tilt toward the cursor (desktop only) |
+| Gentle 3D tilt | [Tilted Card](https://reactbits.dev/components/tilted-card) | Project rows, emblem card and 3D inspector stage tilt toward the cursor with glare (desktop only) |
+| Scroll Stack | [Scroll Stack](https://reactbits.dev/components/scroll-stack) | Journey milestones stick and stack, scaling/dimming as the next card arrives |
+| Split Text | [Split Text](https://reactbits.dev/text-animations/split-text) | Hero name reveals line-by-line with a masked rise on load |
+| Decrypted Text | [Decrypted Text](https://reactbits.dev/text-animations/decrypted-text) | Section kickers scramble-decode as they scroll into view |
 | Aurora glow | [Aurora](https://reactbits.dev/backgrounds/aurora) · [Soft Aurora](https://reactbits.dev/backgrounds/soft-aurora) | Slow drifting gold/silver ambient light |
 | ClickSpark | [Click Spark](https://reactbits.dev/animations/click-spark) | Gold spark burst wherever you click |
 | Shiny Text | [Shiny Text](https://reactbits.dev/text-animations/shiny-text) | Light sweep across the *"unmistakable"* heading |
