@@ -63,8 +63,12 @@ Inspired by [React Bits](https://reactbits.dev/get-started/index) (240 animated 
 | Aurora glow | [Aurora](https://reactbits.dev/backgrounds/aurora) · [Soft Aurora](https://reactbits.dev/backgrounds/soft-aurora) | Slow drifting gold/silver ambient light |
 | ClickSpark | [Click Spark](https://reactbits.dev/animations/click-spark) | Gold spark burst wherever you click |
 | Shiny Text | [Shiny Text](https://reactbits.dev/text-animations/shiny-text) | Light sweep across the *"unmistakable"* heading |
+| Logo Loop marquee | [Logo Loop](https://reactbits.dev/animations/logo-loop) | Infinite services ribbon between hero and projects |
+| Circular Text | [Circular Text](https://reactbits.dev/text-animations/circular-text) | Rotating badge on the emblem card |
+| Noise grain | [Noise](https://reactbits.dev/animations/noise) | Subtle film-grain texture overlay |
+| Glow Cursor | [Glow Cursor](https://reactbits.dev/animations/glow-cursor) | Soft gold light trails the cursor (desktop) |
 
-All effects respect `prefers-reduced-motion` and only run where suitable (tilt/spotlight on fine pointers).
+All effects respect `prefers-reduced-motion` and only run where suitable (tilt/spotlight/glow on fine pointers). The page itself is a lean ~70KB HTML shell — the RG emblem is a single cached `/assets/logo.png` (184KB, 800px) instead of multi-megabyte inline base64, so first load is dramatically faster.
 
 ---
 
@@ -141,6 +145,7 @@ Ryan-Portfolio/
 │   ├── og-image-v2.png ← previous share image version
 │   ├── og-image.png    ← first share image version (kept for old shares)
 │   ├── og-image.svg    ← editable source of the share image
+│   ├── logo.png        ← RG emblem, optimized 800px (header + about)
 │   ├── favicon*.png    ← RG logo — browser tab & home-screen icons
 │   └── site.webmanifest ← PWA manifest (name, theme color, icons)
 ├── vercel.json         ← rewrites (old long URL → /, /privacy, /terms)
