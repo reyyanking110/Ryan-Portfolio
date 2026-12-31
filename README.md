@@ -49,6 +49,23 @@ Every project above is featured, with its story, on the [portfolio](https://ryan
 
 Explore it section by section: [Projects](https://ryanbhai.vercel.app/#projects/) · [About](https://ryanbhai.vercel.app/#about/) · [Journey](https://ryanbhai.vercel.app/#journey/) · [Skills](https://ryanbhai.vercel.app/#skills/) · [Connect](https://ryanbhai.vercel.app/#connect/)
 
+### Premium Motion Layer
+
+Inspired by [React Bits](https://reactbits.dev/get-started/index) (240 animated components), ported to vanilla JS/CSS so the site stays a single fast static page — no React build needed:
+
+| Effect | React Bits original | On this site |
+| --- | --- | --- |
+| ShapeWaves hero | [Shape Waves](https://reactbits.dev/backgrounds/shape-waves) | Interactive canvas hero — already built in |
+| Magnetic buttons | [Magnet](https://reactbits.dev/animations/magnet) | Buttons drift toward the cursor |
+| Scroll reveals | [Scroll Reveal](https://reactbits.dev/text-animations/scroll-reveal) | GSAP scroll-triggered entrances |
+| Spotlight rows | [Spotlight Card](https://reactbits.dev/components/spotlight-card) | Gold light follows your cursor across each project row |
+| Gentle 3D tilt | [Tilted Card](https://reactbits.dev/components/tilted-card) | Rows tilt toward the cursor (desktop only) |
+| Aurora glow | [Aurora](https://reactbits.dev/backgrounds/aurora) · [Soft Aurora](https://reactbits.dev/backgrounds/soft-aurora) | Slow drifting gold/silver ambient light |
+| ClickSpark | [Click Spark](https://reactbits.dev/animations/click-spark) | Gold spark burst wherever you click |
+| Shiny Text | [Shiny Text](https://reactbits.dev/text-animations/shiny-text) | Light sweep across the *"unmistakable"* heading |
+
+All effects respect `prefers-reduced-motion` and only run where suitable (tilt/spotlight on fine pointers).
+
 ---
 
 ## Tech Stack
