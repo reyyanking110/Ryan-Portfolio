@@ -137,8 +137,9 @@ Ryan-Portfolio/
 ├── assets/
 │   ├── hero.svg        ← animated hero artwork used in this README
 │   ├── divider.svg     ← animated divider used in this README
-│   ├── og-image-v2.png ← 1200×630 social share preview (live og:image URL)
-│   ├── og-image.png    ← previous share image version (kept for old shares)
+│   ├── og-image-v3.jpg ← 1200×630 GPT-made share preview (live og:image URL)
+│   ├── og-image-v2.png ← previous share image version
+│   ├── og-image.png    ← first share image version (kept for old shares)
 │   ├── og-image.svg    ← editable source of the share image
 │   ├── favicon*.png    ← RG logo — browser tab & home-screen icons
 │   └── site.webmanifest ← PWA manifest (name, theme color, icons)
