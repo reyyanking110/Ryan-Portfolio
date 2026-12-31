@@ -1,0 +1,24 @@
+{
+  "name": "Reyyan Abbas — Creative Developer & Brand Designer",
+  "short_name": "Reyyan Abbas",
+  "description": "Portfolio of Reyyan Abbas (REYYAN GRAPHIX DESIGNZ) — brand identities, interactive web apps and digital experiences from Karachi, Pakistan.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "minimal-ui",
+  "background_color": "#070709",
+  "theme_color": "#070709",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
