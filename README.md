@@ -1,7 +1,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="assets/hero.svg" alt="Reyyan Abbas — Creative Developer and Brand Designer" width="100%">
+  <img src="assets/hero.svg" alt="Syed Reyyan Abbas Rizvi — Creative Developer, Vibe Coder and Brand Designer" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <em>Ideas · Design · Impact</em> — the official portfolio of <strong>Reyyan Abbas</strong>,<br>
+  <em>Ideas · Design · Impact</em> — the official portfolio of <strong>Syed Reyyan Abbas Rizvi</strong>,<br>
   founder of <strong>REYYAN GRAPHIX DESIGNZ</strong>, crafting brand identities and interactive web experiences from Karachi, Pakistan.
 </p>
 
@@ -29,11 +29,14 @@
 
 | Project | What it is | |
 | --- | --- | --- |
-| **Ryan Graphix** | Brand & design studio presence on the web | [Visit ↗](https://ryangraphix.vercel.app/) |
-| **Ryan Game** | Interactive browser game build | [Visit ↗](https://ryangame.vercel.app/) |
-| **PMP4Flow** | Focused web app, live on Vercel | [Visit ↗](https://pmp4flow.vercel.app/) |
-| **Blink Catcher** | Fast-paced interactive mini-experience | [Visit ↗](https://blink-catcher.vercel.app/) |
-| **Shia Pearl** | Elegant event / community website | [Visit ↗](https://shiapearl.vercel.app/) |
+| **Ryan Graphix** | Portfolio &amp; client portal — Next.js + Supabase, PWA | [Visit ↗](https://ryangraphix.vercel.app/) |
+| **Flappy Club** | Endless Flappy Bird browser game | [Visit ↗](https://ryangame.vercel.app/) |
+| **PMP4Flow** | Urdu/Roman Urdu idea → ready Google Flow video prompt | [Visit ↗](https://pmp4flow.vercel.app/) |
+| **BlinkLens** | On-device webcam blink counter &amp; face analysis (MediaPipe) | [Visit ↗](https://blink-catcher.vercel.app/) |
+| **Shia Pearl** | Noor-e-Hidayat — Islamic companion PWA (prayers, Quran, duas) | [Visit ↗](https://shiapearl.vercel.app/) |
+| **Shia Events** | Royal Letter Wiladat greetings in Arabic, Urdu &amp; English | [Visit ↗](https://shia-events.vercel.app/) |
+| **Birthday E-Surprise** | Cinematic birthday film — handwritten letter, rose petals, one link | [Visit ↗](https://hoor-birthday-surprise.vercel.app/) |
+| **Reflex Testing** | Five timed reflex / focus / memory / logic challenges | [Visit ↗](https://reflex4.netlify.app/) |
 | **YouTube — @ItsRyanGraphix** | Creative shorts, visual identities & AI design showcases | [Watch ↗](https://www.youtube.com/@ItsRyanGraphix) |
 
 Every project above is featured, with its story, on the [portfolio](https://ryanbhai.vercel.app/#projects).
@@ -44,10 +47,10 @@ Every project above is featured, with its story, on the [portfolio](https://ryan
 
 - **Interactive hero** — a WebGL-style *ShapeWaves* particle field that reacts to movement and clicks
 - **Editorial layout** — dark obsidian surfaces, brushed-silver text, and a signature gold accent
-- **Scroll choreography** — GSAP-powered reveals, magnetic buttons, and animated counters
-- **Full story arc** — selected work → profile → creative journey → skills → connect, in one smooth page
+- **Scroll choreography** — GSAP-powered reveals, magnetic buttons, sticky stacking journey cards
+- **Full story arc** — selected work → profile → creative journey → skills → achievements → connect, in one smooth page
 
-Explore it section by section: [Projects](https://ryanbhai.vercel.app/#projects/) · [About](https://ryanbhai.vercel.app/#about/) · [Journey](https://ryanbhai.vercel.app/#journey/) · [Skills](https://ryanbhai.vercel.app/#skills/) · [Connect](https://ryanbhai.vercel.app/#connect/)
+Explore it section by section: [Projects](https://ryanbhai.vercel.app/#projects/) · [About](https://ryanbhai.vercel.app/#about/) · [Journey](https://ryanbhai.vercel.app/#journey/) · [Skills](https://ryanbhai.vercel.app/#skills/) · [Achievements](https://ryanbhai.vercel.app/#achievements/) · [Connect](https://ryanbhai.vercel.app/#connect/)
 
 ### Premium Motion Layer
 
@@ -61,7 +64,7 @@ Inspired by [React Bits](https://reactbits.dev/get-started/index) (240 animated 
 | Spotlight rows | [Spotlight Card](https://reactbits.dev/components/spotlight-card) | Gold light follows your cursor across each project row |
 | Gentle 3D tilt | [Tilted Card](https://reactbits.dev/components/tilted-card) | Project rows, emblem card and 3D inspector stage tilt toward the cursor with glare (desktop only) |
 | Scroll Stack | [Scroll Stack](https://reactbits.dev/components/scroll-stack) | Journey milestones stick and stack, scaling/dimming as the next card arrives |
-| Split Text | [Split Text](https://reactbits.dev/text-animations/split-text) | Hero name reveals line-by-line with a masked rise on load |
+| Split Text | [Split Text](https://reactbits.dev/text-animations/split-text) | Hero name reveals line-by-line with a masked rise on load — **Syed** & **Rizvi** in metallic gold framing the white **Reyyan Abbas** |
 | Decrypted Text | [Decrypted Text](https://reactbits.dev/text-animations/decrypted-text) | Section kickers scramble-decode as they scroll into view |
 | Aurora glow | [Aurora](https://reactbits.dev/backgrounds/aurora) · [Soft Aurora](https://reactbits.dev/backgrounds/soft-aurora) | Slow drifting gold/silver ambient light |
 | ClickSpark | [Click Spark](https://reactbits.dev/animations/click-spark) | Gold spark burst wherever you click |
@@ -71,7 +74,7 @@ Inspired by [React Bits](https://reactbits.dev/get-started/index) (240 animated 
 | Noise grain | [Noise](https://reactbits.dev/animations/noise) | Subtle film-grain texture overlay |
 | Glow Cursor | [Glow Cursor](https://reactbits.dev/animations/glow-cursor) | Soft gold light trails the cursor (desktop) |
 
-All effects respect `prefers-reduced-motion` and only run where suitable (tilt/spotlight/glow on fine pointers). The page itself is a lean ~70KB HTML shell — the RG emblem is a single cached `/assets/logo.png` (184KB, 800px) instead of multi-megabyte inline base64, so first load is dramatically faster.
+All effects respect `prefers-reduced-motion` and only run where suitable (tilt/spotlight/glow on fine pointers). The page itself is a lean ~100KB HTML shell — the RG emblem is a single cached `/assets/logo.png` (184KB, 800px) instead of multi-megabyte inline base64, so first load is dramatically faster.
 
 ---
 
@@ -159,9 +162,9 @@ Ryan-Portfolio/
 
 ---
 
-## About Reyyan
+## About Syed Reyyan Abbas Rizvi
 
-Independent graphic designer and web developer based in **Karachi, Pakistan**. Through **REYYAN GRAPHIX DESIGNZ** he works on brand identities, logos, social media graphics, YouTube thumbnails, and modern web applications — and manages the online presence of local business clients. Currently completing a **Certificate in Information Technology (CIT), 2025–2026**.
+Creative Developer, Vibe Coder &amp; Brand Designer based in **Karachi, Pakistan**, founder of **REYYAN GRAPHIX DESIGNZ**. He works on brand identities, logos, social media graphics, YouTube thumbnails and modern web applications — and manages the online presence of local business clients. Currently in **Class X**, with a **CIT (2025–2026)** from Info Channel Institute Karachi and an **Alison Generative AI** certificate (89%). His ambition: grow REYYAN GRAPHIX DESIGNZ into a software studio as a skilled developer and AI-focused entrepreneur.
 
 ---
 
@@ -186,7 +189,7 @@ Both pages are linked in the portfolio footer and in the Connect section.
 </p>
 
 <p align="center">
-  <strong>Designed &amp; built by Reyyan Abbas</strong> · REYYAN GRAPHIX DESIGNZ · Karachi, Pakistan<br>
+  <strong>Designed &amp; built by Syed Reyyan Abbas Rizvi</strong> · REYYAN GRAPHIX DESIGNZ · Karachi, Pakistan<br>
   <sub>Discipline in design. Precision in code.</sub>
 </p>
 
