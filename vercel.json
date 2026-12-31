@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/reyyan_abbas_creative_developer_brand_designer.html",
+      "destination": "/index.html"
+    }
+  ]
+}
