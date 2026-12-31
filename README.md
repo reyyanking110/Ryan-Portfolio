@@ -136,7 +136,11 @@ Ryan-Portfolio/
 ├── terms-and-conditions.html ← Terms & Conditions page
 ├── assets/
 │   ├── hero.svg        ← animated hero artwork used in this README
-│   └── divider.svg     ← animated divider used in this README
+│   ├── divider.svg     ← animated divider used in this README
+│   ├── og-image.png    ← 1200×630 social share preview (WhatsApp/Facebook/LinkedIn)
+│   ├── og-image.svg    ← editable source of the share image
+│   ├── favicon*.png    ← RG logo — browser tab & home-screen icons
+│   └── site.webmanifest ← PWA manifest (name, theme color, icons)
 ├── vercel.json         ← rewrites (old long URL → /, /privacy, /terms)
 └── README.md           ← you are here
 ```
